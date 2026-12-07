@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World Uche</title>
+
+  <style> 
+    button {
+    background-color: red;
+    color: white;
+  }
+    form {
+    border: 2px solid lightgray;
+    padding: 20px;}
+
+    .buy-now {
+      background-color: black;
+      color: white;
+      font-size: 16px;
+      font-color: white;
+      font-weight: bold;
+      padding: 14px 28px;
+      border: 3px solid green;
+      border-radius: 8px;
+
+    }
+    
+    .buy-now:hover {
+      background-color: blue;
+    }
+
+    .buy-now:active {
+      border-style: dashed;
+      font-color: black;
+      background-color: yellow;
+      transform: scale(0.97);
+    }
+
+    .buy-now: focus {
+      outline: 4px solid orange
+      outline-offset: 3px;
+    }
+
+
+
+
+
+  </style>
+</head>
+  <header>
+      <nav></nav>
+    </header>
+
+   <!-- <h1><Form Demo</h1>
+      <p>Let's Build Something Amazing!</p>
+  <main>
+    <section>
+      <h1>Company Name</h1>
+    </section>
+    <section>
+    <p1>
+  <h2>Contact Us</h2>
+  <address>
+    <p>Email: hello@example.com</p>
+    <p>Phone: 123-456-7890</p>
+  </address>
+</section>
+
+    </main>
+
+    -->
+<body>
+
+  <header>
+    <h1>Welcome to my Portfolio</h1>
+    <p>Welcome to my personal landing page.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Contact Me</h2>
+      <img src="images.jpeg" alt="A golden fox" width="200">
+
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea><br><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+
+
+  </main>
+
+
+
+
+
+  <p>Hello I am Uche</p>
+
+  <h1>Form Demo</h1>
+      <p>Let's Build a Sign-Up Form</p>
+
+      <form>
+        <label for="email">Email address:</label><br>
+        <input type ="email" id="email" name="email" required><br>
+
+        <label for="source">How did you hear about me?</label><br>
+<select id="source" name="source">
+              <option value="">Select an option</option>
+              <option value="google">Google</option>
+              <option value="friend">Friend</option>
+              <option value="social-media">Social Media</option>
+              <option value="other">Other</option>
+  </select><br><br=>
+
+  <button type="submit">Submit</button></button>
+
+      </form>
+
+
+  <H1>261204 Class</H1>
+
+  <button type="button" class="buy-now">Buy Now</button>
+
+
+  <script>
+
+    const balance = 500;
+    const withdrawal = 100;
+    const correctPin = 1234;
+    const enteredPin = 1234;
+
+if (balance > withdrawal && enteredPin === correctPin) {
+    console.log("Dispensing $" + withdrawal);
+    console.log("New balance: $" + (balance - withdrawal));
+} else {
+  console.log("Insufficient Funds.");
+}
+
+function calculateGrade(score) {
+  if (score >= 90) {
+    return "A";
+  } else if (score >= 80) {
+    return "B";
+  } else if (score >= 70) {
+    return "C";
+  } else {
+    return "F";
+  }
+}
+
+console.log(calculateGrade(85)); 
+console.log(calculateGrade(72));
+console.log(calculateGrade(95));
+console.log(calculateGrade(60));
+console.log(calculateGrade(30));
+
+
+
+function gradeCalculator (score)
+
+{
+
+  if(score < 0 || score > 100 || typeof score !== 'number') {
+
+    return 'Invalid score';
+
+  }
+
+   
+
+  if (score >=85) {
+
+    return 'A'
+
+  }
+
+  else if (score >=65) { 
+
+    return 'B'
+
+  }
+
+  else if (score >=45) {
+
+    return 'C'
+
+  }
+
+  else { 
+
+    return 'F'
+
+  }
+
+}
+
+
+
+// Tests
+
+console.log(gradeCalculator(90)); // Output: 'A'
+
+console.log(gradeCalculator(70)); // Output: 'B'
+
+console.log(gradeCalculator(50)); // Output: 'C'
+
+console.log(gradeCalculator(30)); // Output: 'F'
+
+
+
+console.log(gradeCalculator(110)); 
+
+console.log(gradeCalculator(-42)); 
+
+console.log(gradeCalculator({})); 
+
+console.log(gradeCalculator([])); 
+
+console.log(gradeCalculator("")); 
+
+console.log(gradeCalculator("test")); 
+
+console.log(gradeCalculator(new Date())); 
+
+
+let currentHour = new Date().getHours();
+
+
+function getGreeting(hour) {
+  // Validating the input
+  if (hour <= 0 || hour > 23 || typeof hour !== 'number') {
+    return 'Invalid hour';
+  }
+
+  if (hour < 12) {
+    return 'Good morning';
+  } else if (hour < 18) {
+    return 'Good afternoon';
+  } else {
+    return 'Good evening';
+  }
+}
+
+console.log(getGreeting(currentHour))
+
+//test
+
+console.log(getGreeting(9)); // Output: 'Good morning'
+console.log(getGreeting(15)); // Output: 'Good afternoon'
+console.log(getGreeting(20)); // Output: 'Good evening'
+console.log(getGreeting(25)); // Output: 'Invalid hour'
+
+console.log(getGreeting(-5)); // Output: 'Invalid hour'
+console.log(getGreeting("good evening")); // Output: 'Invalid hour'
+console.log(getGreeting({})); // Output: 'Invalid hour'
+console.log(getGreeting([])); // Output: 'Invalid hour'
+console.log(getGreeting(new Date())); // Output: 'Invalid hour'
+console.log(getGreeting("")); // Output: 'Invalid hour'
+console.log(getGreeting(null)); // Output: 'Invalid hour'
+
+
+</script>
+
+
+
+
+</body>
+</html>
