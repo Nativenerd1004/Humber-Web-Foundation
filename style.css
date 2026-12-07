@@ -54,3 +54,26 @@ body {
   flex-wrap: wrap;
   justify-content: center;
 }
+
+/*h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  color: blue;
+  padding: 1rem 1rem;
+}
+
+p {
+  font-size: 1rem;
+  margin: 0;
+  color: black;
+  padding: 0.5rem 1rem;
+}*/
+
+.about-section {
+  padding: 3rem 1.5rem;
+}
+
+h1 {
+  color: blue;
+}
