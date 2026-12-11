@@ -30,6 +30,10 @@ const projectContainer = document.querySelector("#projects-container");
 console.log(projectContainer);
 
 function renderProjects(projects) {
+    if (projects.length === 0) {
+    projectContainer.innerHTML = `<p class="no-results">No projects match your search.</p>`;
+    return;
+  }
   let html = "";
 
   projects.forEach((project) => {
@@ -48,3 +52,21 @@ projectContainer.innerHTML = html;
 }
 
 renderProjects(myProjects);
+
+const searchInput = document.querySelector("#project-search");
+
+searchInput.addEventListener("input", (event) => {
+    const searchText = event.target.value.toLowerCase();
+  console.log(searchText);
+
+  const filteredProjects = myProjects.filter((project) => {
+    return (
+      project.title.toLowerCase().includes(searchText) ||
+      project.description.toLowerCase().includes(searchText)
+    );
+  });
+
+  console.log(filteredProjects);
+  renderProjects(filteredProjects);
+
+});
