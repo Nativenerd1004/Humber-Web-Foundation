@@ -25,3 +25,26 @@ const myProjects = [
 ];
 
 console.table(myProjects);
+
+const projectContainer = document.querySelector("#projects-container");
+console.log(projectContainer);
+
+function renderProjects(projects) {
+  let html = "";
+
+  projects.forEach((project) => {
+    html += `
+    <article class="project-card">
+        <img src="${project.image}" alt="${project.imageAlt}">
+        <span class="project-badge">${project.category}</span>
+        <h3>${project.title}</h3>
+        <p>${project.description}</p>
+        <a class="project-button" href="#">View Project</a>
+    </article>
+    `;
+});
+
+projectContainer.innerHTML = html;
+}
+
+renderProjects(myProjects);
