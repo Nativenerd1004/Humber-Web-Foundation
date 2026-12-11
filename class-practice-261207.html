@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+   <input type="text" id="item">
+    <button id="addButton">Add Item</button>
+    <ul id="itemList"></ul>
+
+    <script>
+      const item=document.querySelector("#item");
+      const addButton=document.querySelector("#addButton");
+      const itemList=document.querySelector("#itemList");
+
+      addButton.addEventListener("click", ()=>{
+        const value=item.value
+        const listItem=document.createElement("li");
+        listItem.innerText=value;
+        itemList.appendChild(listItem);
+      })
+
+      clearButton.addEventListener("click", ()=>{
+        itemList.innerHTML="";
+      })
+    </script>
+  
+</body>
+</html>
